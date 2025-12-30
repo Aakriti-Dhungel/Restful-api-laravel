@@ -1,3 +1,39 @@
+## Laravel API 
+
+Laravel API with authentication and post management built with Laravel + Sanctum. Users can register, login, and manage posts (CRUD).
+
+## Features
+- User signup & login
+- Token-based auth
+- Create, view, update, delete posts
+
+---
+
+## Setup
+1. Clone repo & install dependencies  
+```bash
+git clone https://github.com/Aakriti-Dhungel/Restful-api-laravel.git
+composer install
+cp .env.example .env
+php artisan migrate
+php artisan key:generate
+php artisan serve
+````
+
+---
+
+## API Endpoints
+
+- POST `/api/register` → Sign up
+- POST `/api/login` → Login
+- POST `/api/logout` → Logout
+- GET `/api/posts` → List posts
+- POST `/api/posts` → Create post
+- GET `/api/posts/{id}` → View post
+- PUT/PATCH `/api/posts/{id}` → Update post
+- DELETE `/api/posts/{id}` → Delete post
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
